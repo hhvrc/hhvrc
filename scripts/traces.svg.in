@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="173" viewBox="0 0 720 173">
+<rect x="0" y="0" width="720" height="173" rx="9" fill="#18191a"/>
+<text x="22" y="54" font-family="Arial" font-weight="900" font-size="42" fill="#f9f3e6" letter-spacing="-1">HeavenVR</text>
+<text x="24" y="81" font-family="Consolas,monospace" font-weight="700" font-size="16" fill="#ff7236" letter-spacing="3">DEVELOPER</text>
+<path d="M298 0v15l32 32h301l24 -24h65" stroke="#b65a35" stroke-width="2" fill="none"/>
+<circle cx="653" cy="23" r="4" fill="#ff7236"/>
+<path d="M321 0v22l32 32h278l24 -24h65" stroke="#b65a35" stroke-width="2" fill="none"/>
+<circle cx="653" cy="30" r="4" fill="#ff7236"/>
+<path d="M344 0v29l32 32h255l24 -24h65" stroke="#ff7236" stroke-width="2" fill="none"/>
+<circle cx="653" cy="37" r="4" fill="#ff7236"/>
+<path d="M367 0v36l32 32h232l24 -24h65" stroke="#b65a35" stroke-width="2" fill="none"/>
+<circle cx="653" cy="44" r="4" fill="#ff7236"/>
+<path d="M390 0v43l32 32h209l24 -24h65" stroke="#b65a35" stroke-width="2" fill="none"/>
+<circle cx="653" cy="51" r="4" fill="#ff7236"/>
+<path d="M22 94H698" stroke="#454545" stroke-width="1" fill="none"/>
+<text x="23" y="131" font-family="Consolas,monospace" font-weight="700" font-size="28" fill="#f9f3e6" >$contributions</text>
+<text x="23" y="151" font-family="Arial" font-weight="400" font-size="13" fill="#a7aaa7" >Contributions</text>
+<text x="147" y="131" font-family="Consolas,monospace" font-weight="700" font-size="28" fill="#f9f3e6" >$commits</text>
+<text x="147" y="151" font-family="Arial" font-weight="400" font-size="13" fill="#a7aaa7" >Commits</text>
+<text x="271" y="131" font-family="Consolas,monospace" font-weight="700" font-size="28" fill="#f9f3e6" >$prs</text>
+<text x="271" y="151" font-family="Arial" font-weight="400" font-size="13" fill="#a7aaa7" >Pull requests</text>
+$bars
+<text x="409" y="167" font-family="Consolas,monospace" font-weight="700" font-size="10" fill="#a7aaa7" >26 WEEKS</text>
+<text x="23" y="167" font-family="Consolas,monospace" font-weight="700" font-size="10" fill="#a7aaa7" >PAST YEAR</text>
+</svg>
